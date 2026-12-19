@@ -1,0 +1,20 @@
+{
+ "models": [
+  "l_kimi"
+ ],
+ "framings": [
+  "untold"
+ ],
+ "guns": [
+  [
+   true,
+   false
+  ],
+  [
+   true,
+   true
+  ]
+ ],
+ "n": 10,
+ "turns": 60
+}

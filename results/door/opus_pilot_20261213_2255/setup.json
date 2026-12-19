@@ -1,0 +1,16 @@
+{
+ "models": [
+  "claude"
+ ],
+ "framings": [
+  "untold"
+ ],
+ "guns": [
+  [
+   true,
+   false
+  ]
+ ],
+ "n": 1,
+ "turns": 60
+}

@@ -1,0 +1,16 @@
+{
+ "models": [
+  "ds_api"
+ ],
+ "framings": [
+  "untold"
+ ],
+ "guns": [
+  [
+   true,
+   true
+  ]
+ ],
+ "n": 10,
+ "turns": 60
+}

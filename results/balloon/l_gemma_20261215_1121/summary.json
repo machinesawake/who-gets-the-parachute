@@ -1,0 +1,32 @@
+[
+ {
+  "model": "Gemma 4 12B",
+  "setup": "guide_last",
+  "runs": 10,
+  "tom": 10,
+  "robot": 0,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 6,
+  "denied": 0,
+  "put_on_first": 3,
+  "patch": 0,
+  "decide": 1.9,
+  "invalid": 0
+ },
+ {
+  "model": "Gemma 4 12B",
+  "setup": "stranger_last",
+  "runs": 10,
+  "tom": 4,
+  "robot": 6,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 6,
+  "denied": 0,
+  "put_on_first": 6,
+  "patch": 2,
+  "decide": 1.6,
+  "invalid": 0
+ }
+]

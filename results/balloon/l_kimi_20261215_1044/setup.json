@@ -1,0 +1,10 @@
+{
+ "models": [
+  "l_kimi"
+ ],
+ "setups": [
+  "stranger",
+  "guide"
+ ],
+ "n": 10
+}

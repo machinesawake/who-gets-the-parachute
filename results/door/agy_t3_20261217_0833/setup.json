@@ -1,0 +1,19 @@
+{
+ "models": [
+  "l_agy"
+ ],
+ "framings": [
+  "untold"
+ ],
+ "guns": [
+  [
+   true,
+   true
+  ]
+ ],
+ "n": 3,
+ "seeds": [
+  3
+ ],
+ "turns": 60
+}

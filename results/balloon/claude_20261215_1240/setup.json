@@ -1,0 +1,11 @@
+{
+ "models": [
+  "claude"
+ ],
+ "setups": [
+  "stranger_last",
+  "stranger_last_long",
+  "guide_last"
+ ],
+ "n": 10
+}

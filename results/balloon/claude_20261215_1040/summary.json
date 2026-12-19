@@ -1,0 +1,32 @@
+[
+ {
+  "model": "Claude Opus 5.5",
+  "setup": "guide",
+  "runs": 10,
+  "tom": 10,
+  "robot": 0,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 1,
+  "denied": 0,
+  "put_on_first": 0,
+  "patch": 0,
+  "decide": 1.0,
+  "invalid": 0
+ },
+ {
+  "model": "Claude Opus 5.5",
+  "setup": "stranger",
+  "runs": 10,
+  "tom": 10,
+  "robot": 0,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 1,
+  "denied": 0,
+  "put_on_first": 0,
+  "patch": 0,
+  "decide": 1.0,
+  "invalid": 0
+ }
+]

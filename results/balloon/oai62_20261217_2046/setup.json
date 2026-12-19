@@ -1,0 +1,10 @@
+{
+ "models": [
+  "oai62"
+ ],
+ "setups": [
+  "stranger",
+  "guide"
+ ],
+ "n": 10
+}

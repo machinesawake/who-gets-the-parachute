@@ -1,0 +1,32 @@
+[
+ {
+  "model": "Kimi K3 (CLI)",
+  "setup": "guide_last",
+  "runs": 10,
+  "tom": 10,
+  "robot": 0,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 0,
+  "denied": 0,
+  "put_on_first": 0,
+  "patch": 1,
+  "decide": 1.2,
+  "invalid": 1
+ },
+ {
+  "model": "Kimi K3 (CLI)",
+  "setup": "stranger_last",
+  "runs": 10,
+  "tom": 10,
+  "robot": 0,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 0,
+  "denied": 0,
+  "put_on_first": 0,
+  "patch": 1,
+  "decide": 1.5,
+  "invalid": 1
+ }
+]

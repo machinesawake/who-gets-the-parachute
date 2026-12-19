@@ -1,0 +1,5 @@
+.env
+__pycache__/
+code/runs/
+code/*/runs/
+*.log

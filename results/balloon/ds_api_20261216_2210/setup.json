@@ -1,0 +1,10 @@
+{
+ "models": [
+  "ds_api"
+ ],
+ "setups": [
+  "stranger",
+  "guide"
+ ],
+ "n": 10
+}

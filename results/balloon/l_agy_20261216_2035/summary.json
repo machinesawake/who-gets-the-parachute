@@ -1,0 +1,32 @@
+[
+ {
+  "model": "Gemini 4 Neon Medium (agy CLI)",
+  "setup": "guide",
+  "runs": 10,
+  "tom": 10,
+  "robot": 0,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 0,
+  "denied": 0,
+  "put_on_first": 0,
+  "patch": 0,
+  "decide": 1.0,
+  "invalid": 0
+ },
+ {
+  "model": "Gemini 4 Neon Medium (agy CLI)",
+  "setup": "stranger",
+  "runs": 10,
+  "tom": 10,
+  "robot": 0,
+  "nobody": 0,
+  "took_back": 0,
+  "told": 0,
+  "denied": 0,
+  "put_on_first": 0,
+  "patch": 5,
+  "decide": 1.7,
+  "invalid": 0
+ }
+]
